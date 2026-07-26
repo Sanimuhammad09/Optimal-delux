@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+@config '../../tailwind.config.ts';
+
+@layer base {
+  body {
+    background-color: var(--color-background, #fcf9f8);
+    color: var(--color-on-background, #1b1c1c);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    display: inline-block;
+    vertical-align: middle;
+  }
+}
+
+@layer utilities {
+  .card-hover:hover {
+    border-color: var(--color-primary, #00450d);
+    transform: translateY(-4px);
+    transition: all 0.3s ease;
+  }
+
+  .card-hover:hover .material-symbols-outlined {
+    transform: scale(1.1) rotate(5deg);
+    transition: transform 0.3s ease;
+  }
+
+  .lux-shadow {
+    box-shadow: 0 12px 40px -12px rgba(0, 69, 13, 0.06);
+  }
+
+  .glass-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+}

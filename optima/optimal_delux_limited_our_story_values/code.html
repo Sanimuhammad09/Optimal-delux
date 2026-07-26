@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us | Optimal Delux Limited</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#42493e",
+                    "secondary-fixed": "#ffdad2",
+                    "on-primary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "inverse-primary": "#91d78a",
+                    "surface-dim": "#dcd9d9",
+                    "primary-container": "#1b5e20",
+                    "on-primary-fixed": "#002203",
+                    "on-primary-fixed-variant": "#0c5216",
+                    "on-secondary-fixed-variant": "#5c403a",
+                    "surface": "#fcf9f8",
+                    "on-secondary-container": "#7a5b54",
+                    "tertiary-fixed": "#dee5d6",
+                    "surface-bright": "#fcf9f8",
+                    "tertiary": "#363d33",
+                    "on-tertiary-fixed": "#171d14",
+                    "on-error": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-container": "#4d5449",
+                    "surface-tint": "#2a6b2c",
+                    "outline-variant": "#c0c9bb",
+                    "on-primary-container": "#90d689",
+                    "on-secondary-fixed": "#2b1611",
+                    "surface-container-high": "#eae7e7",
+                    "on-background": "#1b1c1c",
+                    "on-surface": "#1b1c1c",
+                    "background": "#fcf9f8",
+                    "on-tertiary": "#ffffff",
+                    "surface-variant": "#e5e2e1",
+                    "primary-fixed-dim": "#91d78a",
+                    "primary-fixed": "#acf4a4",
+                    "secondary-fixed-dim": "#e5beb5",
+                    "inverse-on-surface": "#f3f0ef",
+                    "surface-container": "#f0eded",
+                    "on-surface-variant": "#41493e",
+                    "surface-container-highest": "#e5e2e1",
+                    "secondary": "#755750",
+                    "secondary-container": "#ffd7ce",
+                    "primary": "#00450d",
+                    "inverse-surface": "#303030",
+                    "outline": "#717a6d",
+                    "on-tertiary-container": "#c1c8ba",
+                    "tertiary-fixed-dim": "#c2c9bb",
+                    "surface-container-low": "#f6f3f2",
+                    "on-secondary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "error-container": "#ffdad6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-safe": "32px",
+                    "gutter": "24px",
+                    "section-padding-mobile": "64px",
+                    "max-width": "1280px",
+                    "section-padding-desktop": "120px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "label-md": ["Manrope"],
+                    "headline-lg": ["Manrope"],
+                    "display-lg": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "headline-md": ["Manrope"],
+                    "display-lg-mobile": ["Manrope"],
+                    "body-lg": ["Manrope"]
+            },
+            "fontSize": {
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .timeline-line {
+            background: linear-gradient(to bottom, transparent, theme('colors.primary'), transparent);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md">
+<!-- TopNavBar -->
+<nav class="bg-surface dark:bg-surface full-width top-0 sticky z-50 border-b border-surface-variant dark:border-outline-variant">
+<div class="flex justify-between items-center max-w-max-width mx-auto px-gutter py-4">
+<div class="flex items-center gap-2">
+<img alt="Optimal Delux Logo" class="h-10 w-auto" src="https://lh3.googleusercontent.com/aida/AP1WRLuUKqtQ86kIaRoZLdQzXUCmnyk7kxGT6qS8QmrQslzCQrECJvsnW8GwRKqKO4EPHjJs2Pt_A4OFxHR3ZY6m0oK9aemKetNpDdWRrXoqAMKnobYT-_ctIIuOTx6dLXN4Uw_ocmOwopBy9xQze0L0dQwvuAkNJVx3CUjsNEtGBoqMakFIgEJj4CVyjR_ausQSDvLv_hkYr7Jzs9HJjLRTQ6JocnbNS5BrnxbGUeiLVkcEUSE9WDORq9wvrOY"/>
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">Optimal Delux Limited</span>
+</div>
+<!-- Desktop Nav -->
+<div class="hidden md:flex items-center gap-8 font-label-md text-label-md">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1" href="#">About Us</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors" href="#">Case Studies</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors" href="#">Sustainability</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-md hover:opacity-80 transition-opacity">
+                Get a Quote
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative overflow-hidden pt-section-padding-desktop pb-section-padding-desktop px-gutter">
+<div class="max-w-max-width mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="reveal">
+<h1 class="font-display-lg text-display-lg text-primary mb-6">Pioneering Efficiency with Quiet Confidence.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-xl">
+                    Optimal Delux Limited stands at the intersection of traditional reliability and modern innovation. We build frameworks for growth that respect both legacy and future potential.
+                </p>
+<div class="flex gap-4">
+<div class="flex items-center gap-2 text-primary font-bold">
+<span class="material-symbols-outlined">shield_with_heart</span>
+<span>Trust-First Approach</span>
+</div>
+<div class="flex items-center gap-2 text-primary font-bold">
+<span class="material-symbols-outlined">trending_up</span>
+<span>Scalable Growth</span>
+</div>
+</div>
+</div>
+<div class="relative reveal delay-100">
+<div class="aspect-square bg-surface-container-high rounded-2xl overflow-hidden shadow-2xl">
+<div class="w-full h-full bg-cover bg-center" data-alt="A high-end corporate office exterior featuring expansive glass walls reflecting a lush green landscape at sunset. The architectural design is minimalist and sleek, representing the brand's 'Verdant Professionalism'. Warm, golden light spills across the frame, creating a sense of growth, stability, and high-level architectural excellence." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCyk1ko9rNe9GItIfUDLP8NBmM1YcHN1pqGRPQO1Kxrdu6czgUHdHK7FJ3OTwvqCl6kr28OrAWC20e5N9HT4kekJ_YkgQ2YBdNW_bg-GPHtFMaI711raGySYnslDc4hAVCpyrTmvYQ6OqAe568nToltyHYD7cRArkhaGsQdn7zcl-4u0ASBX8mNeA1MWr99jr-1fDzXvfYIpOJ96out3LU7De-PR44gAQSbBZ3B1GGOVb_ZGE-YmSJYBoj7B_WwygDL8Eoo1hYmUSo')"></div>
+</div>
+<div class="absolute -bottom-6 -left-6 glass-card p-6 rounded-xl border border-outline-variant shadow-lg max-w-xs">
+<p class="font-label-md text-primary mb-2">OUR REACH</p>
+<p class="font-headline-md text-primary font-extrabold">240+ Global Projects Delivered</p>
+</div>
+</div>
+</div>
+</header>
+<!-- Mission & Values (Bento Grid) -->
+<section class="bg-surface-container-low py-section-padding-desktop px-gutter">
+<div class="max-w-max-width mx-auto">
+<div class="text-center mb-16 reveal">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Values That Drive Us</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Our foundation is built on three core pillars that ensure every operation is executed with absolute precision.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Bento Card 1 -->
+<div class="md:col-span-2 bg-white p-10 rounded-2xl border border-outline-variant flex flex-col justify-between reveal">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-4">verified_user</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Operational Excellence</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">We believe in doing things right the first time. Our systems are designed to eliminate friction and maximize output without compromising on the quality that defines our deluxe identity.</p>
+</div>
+<div class="mt-8 flex gap-2">
+<span class="px-4 py-1 bg-tertiary-fixed text-on-tertiary-fixed-variant rounded-full text-label-md font-label-md">Reliability</span>
+<span class="px-4 py-1 bg-tertiary-fixed text-on-tertiary-fixed-variant rounded-full text-label-md font-label-md">Precision</span>
+</div>
+</div>
+<!-- Bento Card 2 -->
+<div class="bg-primary text-on-primary p-10 rounded-2xl reveal delay-100">
+<span class="material-symbols-outlined text-4xl mb-4">eco</span>
+<h3 class="font-headline-md text-headline-md mb-4">Sustainability</h3>
+<p class="font-body-md opacity-90">Growth is meaningless if it isn't sustainable. Our 'Verdant' philosophy ensures that our progress contributes positively to the ecosystems we operate in.</p>
+</div>
+<!-- Bento Card 3 -->
+<div class="bg-white p-10 rounded-2xl border border-outline-variant reveal delay-200">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">handshake</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Unyielding Integrity</h3>
+<p class="font-body-md text-on-surface-variant">Transparency is our standard. We maintain the highest ethical benchmarks in all our global stakeholder engagements.</p>
+</div>
+<!-- Bento Card 4 -->
+<div class="md:col-span-2 bg-surface-container-highest p-10 rounded-2xl border border-outline-variant reveal delay-300">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Continuous Innovation</h3>
+<p class="font-body-md text-on-surface-variant">The world changes, and so do we. We invest heavily in R&amp;D to ensure our clients always benefit from the absolute edge of technological advancement.</p>
+</div>
+<div class="h-40 rounded-xl overflow-hidden bg-cover bg-center" data-alt="A macro shot of a sleek, modern digital dashboard showing data visualizations in soft greens and greys. The lighting is crisp and cool, emphasizing a high-tech, clean, and futuristic corporate environment that prioritizes information clarity and professional growth." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD7_130Ykvk8LbC_SDhGNHQ6kWs9ALhzn0ncaRioXMD_URdB9Bp3vx04HkPbBAgu-Oozq1Qa8f-zxtgFtZsZRIc10I8aQ3rNh0O9ZniNqZHRUAGXZ2p7CNzMaPQVrzy7tLvZC_2zyZc1Izmva_h4B1MfMkyQUmqpBlubyrc_mY2pr4iTkG7UXjhMsOlR9cchpi--YIlhPctr3mmgwAbI7i8kPQaprVxpjX1Sw5B70wvzswP5haE_dbeWXXo0yhy_zmKbgeBit3qum0')"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Vertical Journey Timeline -->
+<section class="py-section-padding-desktop px-gutter relative overflow-hidden">
+<div class="max-w-4xl mx-auto">
+<div class="text-center mb-20 reveal">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">The Evolution of Excellence</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">A decade of strategic growth and unwavering commitment.</p>
+</div>
+<div class="relative">
+<!-- Center Line -->
+<div class="absolute left-1/2 transform -translate-x-1/2 h-full w-0.5 timeline-line opacity-30"></div>
+<!-- Timeline Items -->
+<div class="space-y-24">
+<!-- Item 1 -->
+<div class="relative flex items-center justify-between reveal">
+<div class="w-5/12 text-right pr-12">
+<span class="text-primary font-bold text-headline-md">2014</span>
+<h4 class="font-headline-md text-headline-md mt-2">Foundation</h4>
+<p class="font-body-md text-on-surface-variant mt-2">Optimal Delux was established with a singular vision: to redefine operational excellence in the industrial sector.</p>
+</div>
+<div class="absolute left-1/2 transform -translate-x-1/2 w-6 h-6 bg-primary rounded-full border-4 border-surface z-10"></div>
+<div class="w-5/12"></div>
+</div>
+<!-- Item 2 -->
+<div class="relative flex items-center justify-between reveal">
+<div class="w-5/12"></div>
+<div class="absolute left-1/2 transform -translate-x-1/2 w-6 h-6 bg-primary rounded-full border-4 border-surface z-10"></div>
+<div class="w-5/12 text-left pl-12">
+<span class="text-primary font-bold text-headline-md">2018</span>
+<h4 class="font-headline-md text-headline-md mt-2">Global Expansion</h4>
+<p class="font-body-md text-on-surface-variant mt-2">We scaled our operations across three continents, integrating advanced logistical frameworks into our core service suite.</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="relative flex items-center justify-between reveal">
+<div class="w-5/12 text-right pr-12">
+<span class="text-primary font-bold text-headline-md">2021</span>
+<h4 class="font-headline-md text-headline-md mt-2">Sustainability Pivot</h4>
+<p class="font-body-md text-on-surface-variant mt-2">Launched our Verdant Initiative, committing to carbon-neutral operations and sustainable resource management across all projects.</p>
+</div>
+<div class="absolute left-1/2 transform -translate-x-1/2 w-6 h-6 bg-primary rounded-full border-4 border-surface z-10"></div>
+<div class="w-5/12"></div>
+</div>
+<!-- Item 4 -->
+<div class="relative flex items-center justify-between reveal">
+<div class="w-5/12"></div>
+<div class="absolute left-1/2 transform -translate-x-1/2 w-6 h-6 bg-primary rounded-full border-4 border-surface z-10"></div>
+<div class="w-5/12 text-left pl-12">
+<span class="text-primary font-bold text-headline-md">Today</span>
+<h4 class="font-headline-md text-headline-md mt-2">The Digital Frontier</h4>
+<p class="font-body-md text-on-surface-variant mt-2">Implementing AI-driven efficiency models and expanding our specialized consulting division for high-growth sectors.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Minds Behind the Mission -->
+<section class="bg-tertiary-container text-on-tertiary-container py-section-padding-desktop px-gutter">
+<div class="max-w-max-width mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="reveal">
+<span class="font-label-md text-label-md uppercase tracking-widest opacity-80 mb-4 block">Our Team</span>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-6">Minds Behind the Mission</h2>
+<p class="font-body-lg text-body-lg mb-8 opacity-90">
+                    Our strength lies in our diversity of thought and unity of purpose. Led by veterans of industry and innovators of tomorrow, we are a collective dedicated to the pursuit of the 'Optimal'.
+                </p>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="p-2 bg-on-tertiary-container/10 rounded-lg">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<div>
+<p class="font-headline-md text-headline-md">Strategic Leadership</p>
+<p class="font-body-md opacity-75">Guiding long-term growth with calculated precision.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="p-2 bg-on-tertiary-container/10 rounded-lg">
+<span class="material-symbols-outlined">engineering</span>
+</div>
+<div>
+<p class="font-headline-md text-headline-md">Operational Agility</p>
+<p class="font-body-md opacity-75">Ensuring seamless execution in complex environments.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="reveal delay-200">
+<img alt="The Optimal Delux Leadership Team" class="rounded-2xl shadow-2xl w-full object-cover aspect-[4/3] border border-white/10" src="https://lh3.googleusercontent.com/aida/AP1WRLs8zy9ZBkWq7VTOSksf9JgXHYkDjckRC1-tsTKYUQGBEPDNxqe0zS_7cAjnJfhd9ndZagF1IoB_bwi2LKfv5vTqy5Mlss9vA3w66mDkskiB4Wc6LsTlKZ4Zr7KLmDrNEi57WO_cps22HVNOUGuLVVbpMBlHsBiqjlIE0onVeib30e_VBy-Jh1h-k4a0RAkPoTrm-RKn8nTwDmXQerC02XiPSCt8Gz9GsDqOZeQ7SnWIjR5lxcNzx6TOdQ"/>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-inverse-surface dark:bg-surface-container-lowest py-section-padding-desktop px-gutter">
+<div class="max-w-max-width mx-auto flex flex-col md:flex-row justify-between items-center gap-base">
+<div class="flex flex-col items-center md:items-start gap-4">
+<div class="flex items-center gap-3">
+<img alt="Optimal Delux Logo" class="h-8 w-auto brightness-0 invert opacity-80" src="https://lh3.googleusercontent.com/aida/AP1WRLuUKqtQ86kIaRoZLdQzXUCmnyk7kxGT6qS8QmrQslzCQrECJvsnW8GwRKqKO4EPHjJs2Pt_A4OFxHR3ZY6m0oK9aemKetNpDdWRrXoqAMKnobYT-_ctIIuOTx6dLXN4Uw_ocmOwopBy9xQze0L0dQwvuAkNJVx3CUjsNEtGBoqMakFIgEJj4CVyjR_ausQSDvLv_hkYr7Jzs9HJjLRTQ6JocnbNS5BrnxbGUeiLVkcEUSE9WDORq9wvrOY"/>
+<span class="font-headline-sm text-headline-sm font-bold text-surface-container-lowest dark:text-primary">Optimal Delux Limited</span>
+</div>
+<p class="text-surface-variant dark:text-on-surface-variant font-body-md">Empowering progress through precision and stability.</p>
+</div>
+<div class="flex flex-col items-center md:items-end gap-6">
+<div class="flex flex-wrap justify-center gap-8 font-label-md">
+<a class="text-surface-variant dark:text-on-surface-variant hover:text-primary-fixed-dim transition-colors" href="#">Privacy Policy</a>
+<a class="text-surface-variant dark:text-on-surface-variant hover:text-primary-fixed-dim transition-colors" href="#">Terms of Service</a>
+<a class="text-surface-variant dark:text-on-surface-variant hover:text-primary-fixed-dim transition-colors" href="#">Cookie Policy</a>
+<a class="text-surface-variant dark:text-on-surface-variant hover:text-primary-fixed-dim transition-colors" href="#">Sitemap</a>
+</div>
+<p class="text-surface-variant dark:text-on-surface-variant font-body-md opacity-60">
+                    © 2024 Optimal Delux Limited. All rights reserved.
+                </p>
+</div>
+</div>
+</footer>
+<script>
+        // Simple Scroll Reveal Animation
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+
+        window.addEventListener("scroll", reveal);
+        // Initial check on load
+        window.addEventListener("load", reveal);
+    </script>
+</body></html>

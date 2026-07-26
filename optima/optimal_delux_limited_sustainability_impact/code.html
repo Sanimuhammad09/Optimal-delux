@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sustainability | Optimal Delux Limited</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed-variant": "#42493e",
+                        "secondary-fixed": "#ffdad2",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#91d78a",
+                        "surface-dim": "#dcd9d9",
+                        "primary-container": "#1b5e20",
+                        "on-primary-fixed": "#002203",
+                        "on-primary-fixed-variant": "#0c5216",
+                        "on-secondary-fixed-variant": "#5c403a",
+                        "surface": "#fcf9f8",
+                        "on-secondary-container": "#7a5b54",
+                        "tertiary-fixed": "#dee5d6",
+                        "surface-bright": "#fcf9f8",
+                        "tertiary": "#363d33",
+                        "on-tertiary-fixed": "#171d14",
+                        "on-error": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-container": "#4d5449",
+                        "surface-tint": "#2a6b2c",
+                        "outline-variant": "#c0c9bb",
+                        "on-primary-container": "#90d689",
+                        "on-secondary-fixed": "#2b1611",
+                        "surface-container-high": "#eae7e7",
+                        "on-background": "#1b1c1c",
+                        "on-surface": "#1b1c1c",
+                        "background": "#fcf9f8",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e5e2e1",
+                        "primary-fixed-dim": "#91d78a",
+                        "primary-fixed": "#acf4a4",
+                        "secondary-fixed-dim": "#e5beb5",
+                        "inverse-on-surface": "#f3f0ef",
+                        "surface-container": "#f0eded",
+                        "on-surface-variant": "#41493e",
+                        "surface-container-highest": "#e5e2e1",
+                        "secondary": "#755750",
+                        "secondary-container": "#ffd7ce",
+                        "primary": "#00450d",
+                        "inverse-surface": "#303030",
+                        "outline": "#717a6d",
+                        "on-tertiary-container": "#c1c8ba",
+                        "tertiary-fixed-dim": "#c2c9bb",
+                        "surface-container-low": "#f6f3f2",
+                        "on-secondary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-safe": "32px",
+                        "gutter": "24px",
+                        "section-padding-mobile": "64px",
+                        "max-width": "1280px",
+                        "section-padding-desktop": "120px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Manrope"],
+                        "headline-lg": ["Manrope"],
+                        "display-lg": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "headline-md": ["Manrope"],
+                        "display-lg-mobile": ["Manrope"],
+                        "body-lg": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "display-lg-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .counter-animate {
+            transition: all 2s cubic-bezier(0.1, 0, 0.1, 1);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(224, 224, 224, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="bg-surface sticky top-0 z-50 border-b border-surface-variant full-width">
+<div class="flex justify-between items-center max-w-max-width mx-auto px-gutter py-4">
+<div class="flex items-center gap-3">
+<img alt="Optimal Delux Limited Logo" class="h-10 w-auto" src="https://lh3.googleusercontent.com/aida/AP1WRLuUKqtQ86kIaRoZLdQzXUCmnyk7kxGT6qS8QmrQslzCQrECJvsnW8GwRKqKO4EPHjJs2Pt_A4OFxHR3ZY6m0oK9aemKetNpDdWRrXoqAMKnobYT-_ctIIuOTx6dLXN4Uw_ocmOwopBy9xQze0L0dQwvuAkNJVx3CUjsNEtGBoqMakFIgEJj4CVyjR_ausQSDvLv_hkYr7Jzs9HJjLRTQ6JocnbNS5BrnxbGUeiLVkcEUSE9WDORq9wvrOY"/>
+<span class="font-headline-md text-headline-md font-bold text-primary">Optimal Delux Limited</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Services</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">About Us</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Case Studies</a>
+<a class="font-label-md text-label-md text-primary border-b-2 border-primary pb-1" href="#">Sustainability</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Contact</a>
+</nav>
+<button class="bg-primary text-on-primary px-6 py-2 rounded font-label-md hover:opacity-90 transition-opacity">
+                Get a Quote
+            </button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative py-section-padding-desktop overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent z-10"></div>
+<div class="h-full w-full opacity-20">
+
+</div>
+</div>
+<div class="max-w-max-width mx-auto px-gutter relative z-20 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="space-y-6">
+<div class="inline-flex items-center gap-2 bg-primary-container/10 text-primary-container px-4 py-1 rounded-full border border-primary-container/20">
+<span class="material-symbols-outlined text-sm">eco</span>
+<span class="font-label-md text-label-md uppercase tracking-wider">Our ESG Commitment</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-primary max-w-xl">Cultivating a Sustainable Future through Innovation.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                        Optimal Delux Limited is redefining corporate responsibility in agriculture and beyond, merging expert agronomist insight with cutting-edge environmental stewardship.
+                    </p>
+<div class="flex gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-lg font-label-md hover:shadow-lg transition-all">Download Report 2024</button>
+<button class="border border-primary text-primary px-8 py-4 rounded-lg font-label-md hover:bg-primary/5 transition-all">Learn More</button>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary/5 rounded-2xl blur-2xl group-hover:bg-primary/10 transition-all duration-500"></div>
+<img class="relative rounded-2xl shadow-xl w-full object-cover aspect-[4/5]" data-alt="A professional female agronomist smiling warmly inside a modern greenhouse. She is wearing a navy blue polo shirt with the Optimal Delux logo and holding a digital tablet displaying agricultural growth charts. The background features lush rows of tomato plants under a high-tech arched structure with soft natural morning light filtering through the panels." src="https://lh3.googleusercontent.com/aida/AP1WRLsAAPad3otsBZuuNmL0ekvLSSw_GXgMKKOoi-ijgRVlvDLpuTjY86fox9yCOPnWAQ7FvApfXaxzA1Tvr-oHFnPwPt9JhXivD2UtqnpmqwlhbQ9NSfSwMS6JGo65NyViexDbHFPhMYpIU07kkL3wDdexfpy5bv7WsfHK-yP0hxIJLr5jNlXSGtndlq--4IckCfJl06RPQxYtdsjAlsCCNYrjdU3X4JfXzTExdgooFdjYCapOtWdZZwQ0_Q"/>
+<div class="absolute -bottom-6 -left-6 glass-card p-6 rounded-xl shadow-lg border border-outline-variant max-w-[240px]">
+<p class="font-label-md text-primary mb-2">Expert Consultation</p>
+<p class="text-xs text-on-surface-variant">Our team of 50+ certified agronomists works daily to minimize environmental footprint while maximizing yield.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Impact Metrics Section -->
+<section class="bg-primary py-section-padding-desktop text-on-primary">
+<div class="max-w-max-width mx-auto px-gutter">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg mb-4">Driving Measurable Global Impact</h2>
+<p class="font-body-md text-body-md text-on-primary/80 max-w-2xl mx-auto">We don't just promise sustainability; we track every metric to ensure our operations empower communities and protect our planet.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="text-center space-y-2 p-8 border border-on-primary/10 rounded-2xl hover:bg-on-primary/5 transition-colors">
+<span class="material-symbols-outlined text-4xl mb-4" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+<div class="font-display-lg text-display-lg"><span class="counter" data-target="45">0</span>%</div>
+<p class="font-label-md text-label-md text-on-primary/70">Water Usage Reduction</p>
+</div>
+<div class="text-center space-y-2 p-8 border border-on-primary/10 rounded-2xl hover:bg-on-primary/5 transition-colors">
+<span class="material-symbols-outlined text-4xl mb-4" style="font-variation-settings: 'FILL' 1;">solar_power</span>
+<div class="font-display-lg text-display-lg"><span class="counter" data-target="82">0</span>%</div>
+<p class="font-label-md text-label-md text-on-primary/70">Renewable Energy Sourcing</p>
+</div>
+<div class="text-center space-y-2 p-8 border border-on-primary/10 rounded-2xl hover:bg-on-primary/5 transition-colors">
+<span class="material-symbols-outlined text-4xl mb-4" style="font-variation-settings: 'FILL' 1;">groups</span>
+<div class="font-display-lg text-display-lg"><span class="counter" data-target="12">0</span>k+</div>
+<p class="font-label-md text-label-md text-on-primary/70">Local Farmers Empowered</p>
+</div>
+<div class="text-center space-y-2 p-8 border border-on-primary/10 rounded-2xl hover:bg-on-primary/5 transition-colors">
+<span class="material-symbols-outlined text-4xl mb-4" style="font-variation-settings: 'FILL' 1;">forest</span>
+<div class="font-display-lg text-display-lg"><span class="counter" data-target="250">0</span>k</div>
+<p class="font-label-md text-label-md text-on-primary/70">Trees Planted Globally</p>
+</div>
+</div>
+</div>
+</section>
+<!-- ESG Bento Grid -->
+<section class="py-section-padding-desktop bg-surface">
+<div class="max-w-max-width mx-auto px-gutter">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Our Three Pillars of Excellence</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">We align our corporate goals with the United Nations Sustainable Development Goals (SDGs) to create a holistic value chain.</p>
+</div>
+<a class="text-primary font-label-md flex items-center gap-2 hover:underline" href="#">
+                        Explore Full Strategy <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[300px]">
+<!-- Environmental -->
+<div class="md:col-span-2 relative group overflow-hidden rounded-2xl border border-outline-variant bg-surface-container-low">
+<div class="absolute inset-0 opacity-10 group-hover:opacity-20 transition-opacity">
+<img class="w-full h-full object-cover" data-alt="Close-up artistic shot of healthy green seedlings emerging from rich dark soil, captured with macro photography. Soft, warm sunlight glows through the delicate leaves, symbolizing growth, regeneration, and the environmental stewardship of Optimal Delux Limited. Minimalist and professional composition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJGsQQQhy3UpRx3dXQs4tu0f_uW2AP9Azmg54aBr0RhjdURZKAlhICDcxOe8UpOX_e7AHW750obJcOv4rKqRg_OczMyKZwQBuWSg0zkA63rLlfNWHLh5vwm_SZjAVOek-bKZIiPM-azSYrwdj_iE7BKX3jWeBFGHhuLYvK6EvMwiS0HSTXmwXdahdNn-ycZVmK5W27pb2s77H8X3_VtRxwHo1lmIF0ysuheIFMLeGUqinwa4M09damjGmlFyEoOUZqSqtYVezMdww"/>
+</div>
+<div class="relative h-full p-10 flex flex-col justify-end">
+<span class="text-primary font-bold text-sm tracking-widest uppercase mb-2">Environmental</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Regenerative Stewardship</h3>
+<p class="font-body-md text-on-surface-variant max-w-md">Implementing circular economy models and zero-waste initiatives across all our global facilities and partner farms.</p>
+</div>
+</div>
+<!-- Social -->
+<div class="relative group overflow-hidden rounded-2xl border border-outline-variant bg-tertiary-container text-on-tertiary-container">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10"></div>
+<div class="absolute inset-0">
+<img class="w-full h-full object-cover" data-alt="A diverse group of community members and agricultural workers laughing and collaborating in an outdoor community workshop. The setting is bright and cheerful, highlighting social empowerment and diversity. Warm golden hour lighting enhances the sense of community and trust." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRvzLvU1l1Eq2EsCYjKu4aSmr5lbuOVIzljaT_nQwMQWCAA-uJH_5pEhZJxeT5bKPytDBHVq38Se97byHp-38UY6Nj1BVWp-XhAgEbgVMsUfoqje0QjFDPKXjhwE2qHZMumCeP0S1TvJIk5McK70xBA1mqtrfTfibI8XEKzpjiknWMBfwI_SgDFA7la3D3odIdfw4NAiJjJ4qUO6APRPtaKc5a9rYlV5A2jvhfx9IV8ofVCxK8YssuUCRmOAOgeWA9No568igMiAQ"/>
+</div>
+<div class="relative h-full p-10 flex flex-col justify-end z-20">
+<span class="text-on-primary-container font-bold text-sm tracking-widest uppercase mb-2">Social</span>
+<h3 class="font-headline-md text-headline-md text-white mb-4">Community Prosperity</h3>
+<p class="text-white/80">Providing fair wages, safety training, and digital literacy to over 12,000 workers worldwide.</p>
+</div>
+</div>
+<!-- Governance -->
+<div class="relative group overflow-hidden rounded-2xl border border-outline-variant bg-white">
+<div class="p-10 flex flex-col h-full">
+<div class="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">verified_user</span>
+</div>
+<span class="text-primary font-bold text-sm tracking-widest uppercase mb-2">Governance</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Ethical Transparency</h3>
+<p class="font-body-md text-on-surface-variant">Third-party audited ESG reporting ensuring absolute integrity and stakeholder trust in every operation.</p>
+</div>
+</div>
+<!-- Innovation -->
+<div class="md:col-span-2 relative group overflow-hidden rounded-2xl border border-outline-variant bg-surface-container-high">
+<div class="absolute inset-0 opacity-40">
+
+</div>
+<div class="relative h-full p-10 flex flex-col justify-center">
+<h3 class="font-display-lg text-headline-lg text-primary mb-4">The Innovation Engine</h3>
+<p class="font-body-md text-on-surface-variant max-w-lg">We invest 15% of annual revenue into R&amp;D for sustainable energy and biological pest control solutions, leading the industry toward a pesticide-free future.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-padding-desktop">
+<div class="max-w-max-width mx-auto px-gutter">
+<div class="bg-primary-container rounded-[2rem] p-12 md:p-24 text-center text-on-primary relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="absolute top-0 left-0 w-64 h-64 bg-white rounded-full blur-[100px]"></div>
+<div class="absolute bottom-0 right-0 w-96 h-96 bg-white rounded-full blur-[120px]"></div>
+</div>
+<div class="relative z-10">
+<h2 class="font-display-lg text-display-lg mb-8">Join the Movement for Operational Excellence.</h2>
+<p class="font-body-lg text-body-lg mb-12 max-w-2xl mx-auto text-on-primary/80">Become a partner in our sustainability journey. Together, we can create reliable growth that respects the earth and empowers humanity.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="bg-on-primary text-primary-container px-10 py-5 rounded-xl font-headline-md hover:scale-105 transition-transform">Contact Our ESG Team</button>
+<button class="border border-on-primary text-on-primary px-10 py-5 rounded-xl font-headline-md hover:bg-on-primary/10 transition-colors">Partner With Us</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-inverse-surface text-surface-container-lowest full-width mt-12">
+<div class="max-w-max-width mx-auto px-gutter py-section-padding-desktop flex flex-col md:flex-row justify-between items-start gap-12">
+<div class="space-y-6 max-w-sm">
+<div class="flex items-center gap-3">
+<img alt="Logo" class="h-12 w-auto invert brightness-0" src="https://lh3.googleusercontent.com/aida/AP1WRLuUKqtQ86kIaRoZLdQzXUCmnyk7kxGT6qS8QmrQslzCQrECJvsnW8GwRKqKO4EPHjJs2Pt_A4OFxHR3ZY6m0oK9aemKetNpDdWRrXoqAMKnobYT-_ctIIuOTx6dLXN4Uw_ocmOwopBy9xQze0L0dQwvuAkNJVx3CUjsNEtGBoqMakFIgEJj4CVyjR_ausQSDvLv_hkYr7Jzs9HJjLRTQ6JocnbNS5BrnxbGUeiLVkcEUSE9WDORq9wvrOY"/>
+<span class="font-headline-sm text-headline-sm font-bold text-surface-container-lowest">Optimal Delux Limited</span>
+</div>
+<p class="font-body-md text-surface-variant">Global leaders in high-trust agricultural solutions and ESG-led industrial management. Efficiency through innovation.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-surface-variant flex items-center justify-center hover:bg-primary-fixed-dim hover:text-primary transition-all" href="#"><span class="material-symbols-outlined text-sm">share</span></a>
+<a class="w-10 h-10 rounded-full border border-surface-variant flex items-center justify-center hover:bg-primary-fixed-dim hover:text-primary transition-all" href="#"><span class="material-symbols-outlined text-sm">linked_camera</span></a>
+<a class="w-10 h-10 rounded-full border border-surface-variant flex items-center justify-center hover:bg-primary-fixed-dim hover:text-primary transition-all" href="#"><span class="material-symbols-outlined text-sm">mail</span></a>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-12">
+<div class="space-y-4">
+<h4 class="font-label-md text-primary-fixed font-bold uppercase tracking-widest">Resources</h4>
+<ul class="space-y-2">
+<li><a class="text-surface-variant hover:text-primary-fixed transition-colors" href="#">Annual Reports</a></li>
+<li><a class="text-surface-variant hover:text-primary-fixed transition-colors" href="#">Case Studies</a></li>
+<li><a class="text-surface-variant hover:text-primary-fixed transition-colors" href="#">White Papers</a></li>
+<li><a class="text-surface-variant hover:text-primary-fixed transition-colors" href="#">Newsroom</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-label-md text-primary-fixed font-bold uppercase tracking-widest">Legal</h4>
+<ul class="space-y-2">
+<li><a class="text-surface-variant hover:text-primary-fixed transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-surface-variant hover:text-primary-fixed transition-colors" href="#">Terms of Service</a></li>
+<li><a class="text-surface-variant hover:text-primary-fixed transition-colors" href="#">Cookie Policy</a></li>
+<li><a class="text-surface-variant hover:text-primary-fixed transition-colors" href="#">Sitemap</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="border-t border-surface-variant/20 max-w-max-width mx-auto px-gutter py-8 text-center">
+<p class="font-body-md text-surface-variant/60">© 2024 Optimal Delux Limited. All rights reserved.</p>
+</div>
+</footer>
+<script>
+        // Counter Animation Logic
+        const observerOptions = {
+            threshold: 0.5
+        };
+
+        const counterObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counter = entry.target;
+                    const target = parseInt(counter.getAttribute('data-target'));
+                    let current = 0;
+                    const increment = target / 50;
+                    const updateCounter = () => {
+                        if (current < target) {
+                            current += increment;
+                            counter.innerText = Math.ceil(current);
+                            setTimeout(updateCounter, 30);
+                        } else {
+                            counter.innerText = target;
+                        }
+                    };
+                    updateCounter();
+                    observer.unobserve(counter);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.counter').forEach(counter => {
+            counterObserver.observe(counter);
+        });
+
+        // Simple scroll parallax effect for glass cards
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const glassCards = document.querySelectorAll('.glass-card');
+            glassCards.forEach(card => {
+                const speed = 0.05;
+                card.style.transform = `translateY(${scrolled * speed}px)`;
+            });
+        });
+    </script>
+</body></html>
