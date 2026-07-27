@@ -52,7 +52,14 @@ function ContactPage() {
                 <span className="material-symbols-outlined text-primary">mail</span>
                 <div>
                   <p className="text-xs font-bold uppercase tracking-wider text-outline">Direct Support</p>
-                  <a className="font-label-md text-primary" href="mailto:hello@optimaldelux.com">hello@optimaldelux.com</a>
+                  <a className="font-label-md text-primary" href="mailto:optimaldelux@gmail.com">optimaldelux@gmail.com</a>
+                </div>
+              </div>
+              <div className="flex items-center gap-3 p-4 bg-surface-container-highest rounded-lg">
+                <span className="material-symbols-outlined text-primary">call</span>
+                <div>
+                  <p className="text-xs font-bold uppercase tracking-wider text-outline">Phone Support</p>
+                  <a className="font-label-md text-primary" href="tel:+2348036535223">+234 803 653 5223</a>
                 </div>
               </div>
             </motion.div>
